@@ -100,5 +100,5 @@ void comeback();
 bool sw3();
 void runProgramOnce();
 
-#endif  // __cplusplus
+#endif	// __cplusplus
 #endif
